@@ -126,7 +126,7 @@ Interactive digital logbook
 
 ▶️ Installation & Setup
 1️⃣ Clone Repository
-git clone https://github.com/your-username/AI-Based-Smart-Parking-System.git
+git clone https://github.com/dineshk-cs/AI-Based-Smart-Parking-System.git
 cd AI-Based-Smart-Parking-System
 
 2️⃣ Install Dependencies
